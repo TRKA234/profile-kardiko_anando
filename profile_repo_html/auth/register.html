@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | Kardiko Anando</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <style>
+      body {
+        background: linear-gradient(135deg, #e0e7ff 0%, #6366f1 100%);
+        font-family: "Segoe UI", Arial, sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .auth-container {
+        background: #fff;
+        padding: 2.5em 2em;
+        border-radius: 18px;
+        box-shadow: 0 4px 24px rgba(99, 102, 241, 0.12);
+        width: 100%;
+        max-width: 350px;
+      }
+      .auth-title {
+        text-align: center;
+        color: #312e81;
+        margin-bottom: 1.5em;
+        font-weight: bold;
+        font-size: 1.5em;
+      }
+      .auth-form input {
+        width: 100%;
+        padding: 0.8em;
+        margin-bottom: 1em;
+        border: 1px solid #e0e7ff;
+        border-radius: 8px;
+        font-size: 1em;
+      }
+      .auth-form button {
+        width: 100%;
+        background: linear-gradient(90deg, #6366f1 0%, #fbbf24 100%);
+        color: #fff;
+        border: none;
+        padding: 0.8em;
+        border-radius: 8px;
+        font-weight: bold;
+        font-size: 1em;
+        cursor: pointer;
+        transition: background 0.2s;
+      }
+      .auth-form button:hover {
+        background: linear-gradient(90deg, #fbbf24 0%, #6366f1 100%);
+      }
+      .auth-link {
+        display: block;
+        text-align: center;
+        margin-top: 1em;
+        color: #6366f1;
+        text-decoration: none;
+        font-size: 0.95em;
+      }
+      .auth-link:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="auth-container">
+      <div class="auth-title">Register</div>
+      <form class="auth-form" action="#" method="post">
+        <input
+          type="text"
+          name="name"
+          placeholder="Full Name"
+          required
+          autocomplete="name"
+        />
+        <input
+          type="email"
+          name="email"
+          placeholder="Email"
+          required
+          autocomplete="username"
+        />
+        <input
+          type="password"
+          name="password"
+          placeholder="Password"
+          required
+          autocomplete="new-password"
+        />
+        <input
+          type="password"
+          name="confirm_password"
+          placeholder="Confirm Password"
+          required
+          autocomplete="new-password"
+        />
+        <button type="submit">Register</button>
+      </form>
+      <a href="login.html" class="auth-link">Already have an account? Login</a>
+    </div>
+  </body>
+</html>
